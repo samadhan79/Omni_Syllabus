@@ -1,0 +1,145 @@
+Course Duration: 2 to 3 Months (Adjustable)
+Target Audience: Students, Beginners, Job Seekers, Developers
+Prerequisites: None (Basic computer knowledge preferred)
+
+Module 1: Introduction to Python
+
+History of Python
+
+Features & Advantages
+
+Installing Python & IDEs (PyCharm, VS Code, Jupyter)
+
+First Python Program (Hello World)
+
+Python Interactive Shell & Script Mode
+
+Comments & Documentation
+
+Understanding Indentation
+
+Module 2: Python Basics
+
+Variables & Data Types
+
+Type Conversion & Type Casting
+
+Operators
+
+Arithmetic, Relational, Logical
+
+Assignment, Bitwise, Identity, Membership
+
+Input / Output Functions
+
+String Manipulation & Formatting
+
+Basic Math Functions
+
+Module 3: Control Flow
+
+Conditional Statements (if, if-else, elif)
+
+Loops (for, while)
+
+Loop Control Statements (break, continue, pass)
+
+List Comprehensions
+
+
+Module 4: Data Structures in Python
+
+List
+
+Creation, Indexing, Slicing
+
+Built-in Functions
+
+Tuple
+
+Set
+
+Dictionary
+
+Keys, Values, Nested Dicts
+
+Built-in Methods for Data Structures
+
+Module 5: Functions & Modules
+
+Defining & Calling Functions
+
+Function Arguments (Default, Keyword, Arbitrary)
+
+Return Values
+
+Lambda Functions
+
+Built-in Functions
+
+Creating & Importing Modules
+
+Python Standard Library
+
+__main__ and Scope of Variables
+
+Module 6: Object-Oriented Programming (OOP)
+
+Classes & Objects
+
+__init__() Constructor
+
+self keyword
+
+Inheritance (Single, Multiple)
+
+Method Overriding
+
+Encapsulation & Polymorphism
+
+Magic Methods / Dunder Methods
+
+
+Module 7: Exception Handling
+
+Errors vs Exceptions
+
+try, except, finally, else
+
+raise and assert
+
+Custom Exceptions
+
+Module 8: File Handling
+
+Reading & Writing Files
+
+Working with Text and CSV Files
+
+with Statement
+
+File Methods (read(), write(), readlines(), etc.)
+
+Module 9: Working with Libraries (Intro Level)
+
+math, random, datetime, os, sys
+
+json, re (Regular Expressions)
+
+requests (for basic API calls)
+
+Module 10: Introduction to Testing & Debugging
+
+Debugging with IDE
+
+Using pdb
+
+Writing Unit Tests with unittest
+
+
+Module 11: Introduction to Data Handling (Optional Add-on)
+
+Using NumPy and Pandas for data manipulation
+
+Basic Data Visualization with Matplotlib
+

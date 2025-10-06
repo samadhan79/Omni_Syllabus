@@ -1,0 +1,219 @@
+Here's a comprehensive PHP syllabus tailored for an educational institute or training center. 
+This syllabus is structured to suit beginner to intermediate-level learners and is ideal for a 2 to 3-month course (depending on weekly hours).
+It covers both core PHP and basic web development integration.
+
+Module 1: Introduction to Web Development
+
+Basics of Web
+
+What is Web Development?
+
+Difference: Static vs Dynamic websites
+
+Client-side vs Server-side scripting
+
+Introduction to HTML, CSS (Quick Review)
+
+Introduction to PHP
+
+What is PHP?
+
+History and evolution
+
+Features and advantages
+
+Module 2: Environment Setup
+
+Installing XAMPP / WAMP / LAMP
+
+Configuring PHP with Apache
+
+Running PHP files in the browser
+
+Understanding htdocs and file paths
+
+Using a Code Editor (VS Code / Sublime)
+
+
+Module 3: PHP Basics
+
+PHP Syntax
+
+Comments in PHP
+
+Variables and Data Types
+
+Constants
+
+Operators
+
+Arithmetic, Assignment, Comparison, Logical, etc.
+
+PHP Output (echo, print)
+
+Embedding PHP in HTML
+
+
+
+
+Module 4: Control Structures
+
+Conditional Statements
+
+if, if-else, if-elseif-else
+
+switch-case
+
+Loops
+
+while, do-while, for
+
+foreach (for arrays)
+
+
+
+Module 5: Functions in PHP
+
+Defining and Calling Functions
+
+Function Parameters and Return Values
+
+Built-in vs User-defined Functions
+
+Variable Scope: Global & Local
+
+Recursive Functions
+
+
+
+Module 6: Arrays in PHP
+
+Indexed Arrays
+
+Associative Arrays
+
+Multidimensional Arrays
+
+Array Functions (e.g., array_push, array_merge, count, etc.)
+
+
+Module 7: Working with Forms
+
+Creating HTML Forms
+
+Handling GET and POST data
+
+$_GET, $_POST, and $_REQUEST
+
+Form Validation (Server-side)
+
+Sanitizing Inputs
+
+Module 8: File Handling
+
+Opening, Reading, and Writing Files
+
+File Uploads
+
+File Paths and Permissions
+
+Module 9: PHP and MySQL (Database Integration)
+
+Introduction to MySQL / MariaDB
+
+PHPMyAdmin Overview
+
+Connecting to MySQL using mysqli
+
+Performing CRUD Operations:
+
+Create, Read, Update, Delete
+
+Prepared Statements (Basic)
+
+Displaying data in HTML tables
+
+
+Module 10: Sessions and Cookies
+
+Introduction to Sessions
+
+$_SESSION usage
+
+Introduction to Cookies
+
+Setting, Getting, and Deleting Cookies
+
+Session vs Cookie comparison
+
+
+Module 11: Authentication System
+
+User Registration
+
+User Login and Logout
+
+Password Hashing (password_hash, password_verify)
+
+Protecting pages (login required)
+
+
+Module 12: PHP with Front-End
+
+Embedding PHP with HTML/CSS
+
+Simple templating (header/footer include)
+
+Introduction to Bootstrap for UI
+
+Displaying dynamic content
+
+
+Module 13: Error Handling & Debugging
+
+Types of Errors (Parse, Fatal, Warning, Notice)
+
+Error Reporting
+
+Try-Catch (Exception Handling)
+
+Logging errors
+
+
+Module 14: Final Project
+
+Mini Project (examples):
+
+Student Management System
+
+Blog Website
+
+Contact Form with Admin Panel
+
+Simple E-Commerce Cart
+
+Project Presentation
+
+Code Review
+
+
+Optional Topics (Advanced/As Time Permits)
+
+Object-Oriented PHP (OOP basics)
+
+Using Composer
+
+Introduction to MVC pattern
+
+REST APIs with PHP
+
+Sending Emails via PHP (PHPMailer)
+
+
+
+
+
+
+
+
+
